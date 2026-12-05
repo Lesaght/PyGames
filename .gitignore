@@ -1,5 +1,13 @@
+# Python
 __pycache__/
 *.py[cod]
-.DS_Store
+*.egg-info/
 .venv/
 venv/
+env/
+
+# OS / редакторы
+.DS_Store
+Thumbs.db
+.idea/
+.vscode/
