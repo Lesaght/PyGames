@@ -1,0 +1,12 @@
+[project]
+name = "tic-tac-toe"
+version = "2.0.0"
+description = "Tkinter Tic-Tac-Toe game with dark theme and minimax AI"
+requires-python = ">=3.14,<3.15"
+dependencies = []
+
+[tool.ruff]
+target-version = "py314"
+
+[tool.ruff.lint]
+select = ["E4", "E7", "E9", "F"]
